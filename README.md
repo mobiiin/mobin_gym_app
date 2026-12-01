@@ -132,3 +132,5 @@ The food library is personal and works offline. This release does not include a 
 Full JSON backups include saved foods, meals, recipes, notes and water entries. Run `node tests/fuel-v26.cjs` and `node tests/modular-v26.cjs` to verify portions, recipes, old log compatibility, backup round trips and UI integration.
 
 Active workouts include an **Occupied** button on each exercise. It skips to the next available exercise without changing routine order, retains sets and pending inputs, and saves a return list in the workout draft. Superset navigation skips occupied machines; the finish review lists any still waiting.
+
+Use **Done** at the bottom of an exercise after logging its sets to collapse it. The compact summary shows its logged count and **Reopen** restores the section. Done status survives reopening the app, and completed exercises are skipped by occupied-machine and superset navigation. Finish workout still saves the complete session to history.
