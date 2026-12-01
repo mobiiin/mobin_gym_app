@@ -130,3 +130,5 @@ Optional fiber, sugar, sodium and saturated fat are tracked with explicit covera
 The food library is personal and works offline. This release does not include a global product database, barcode-camera scanning, or AI photo calorie estimates. The reference app informed workflow ideas only; no proprietary assets or nutrition data were copied. See [Fuel design notes](docs/fuel-reference.md).
 
 Full JSON backups include saved foods, meals, recipes, notes and water entries. Run `node tests/fuel-v26.cjs` and `node tests/modular-v26.cjs` to verify portions, recipes, old log compatibility, backup round trips and UI integration.
+
+Active workouts include an **Occupied** button on each exercise. It skips to the next available exercise without changing routine order, retains sets and pending inputs, and saves a return list in the workout draft. Superset navigation skips occupied machines; the finish review lists any still waiting.
